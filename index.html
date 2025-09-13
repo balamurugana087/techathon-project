@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyAI - AI Exam Preparation Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <h1 class="brand-title">StudyAI</h1>
+                </div>
+                <div class="nav-menu">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#features" class="nav-link">Features</a>
+                    <a href="#study" class="nav-link" id="study-link">Study</a>
+                    <a href="#dashboard" class="nav-link" id="dashboard-link">Dashboard</a>
+                    <button class="btn btn-primary" id="auth-btn">Sign In</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-container">
+                <div class="hero-grid">
+                    <!-- Main Title Block -->
+                    <div class="hero-content">
+                        <div class="hero-card">
+                            <h1 class="hero-title">StudyAI</h1>
+                            <p class="hero-description">
+                                Your intelligent exam preparation companion. Personalized study plans, 
+                                distraction-free sessions, and AI-powered progress tracking.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- AI Badge -->
+                    <div class="hero-badge">
+                        <div class="ai-card">
+                            <div class="ai-icon">🧠</div>
+                            <h2 class="ai-title">AI</h2>
+                            <p class="ai-subtitle">Powered</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Secondary Content -->
+                <div class="hero-secondary">
+                    <div class="hero-info">
+                        <div class="info-item">
+                            <span class="info-icon">🎯</span>
+                            <p>Leveraging the Power of Artificial Intelligence to Shape Your Academic Success</p>
+                        </div>
+                    </div>
+
+                    <div class="hero-cta">
+                        <h3 class="cta-title">Exam Prep</h3>
+                        <p class="cta-description">Smart scheduling, focus tracking, and personalized learning paths</p>
+                        <button class="btn btn-secondary" id="get-started-btn">Get Started Today</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Intelligent Study Features</h2>
+                    <p class="section-description">
+                        Experience the future of exam preparation with AI-powered tools designed 
+                        to maximize your learning efficiency and academic success.
+                    </p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">📅</div>
+                        <h3 class="feature-title">Personalized Study Plans</h3>
+                        <p class="feature-description">
+                            AI-generated study schedules tailored to your exam dates, subjects, 
+                            and learning pace for optimal preparation.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">👁️</div>
+                        <h3 class="feature-title">Focus Mode</h3>
+                        <p class="feature-description">
+                            Distraction-free study sessions with webcam monitoring to detect 
+                            and minimize interruptions during study time.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <h3 class="feature-title">Progress Analytics</h3>
+                        <p class="feature-description">
+                            Detailed insights into your study habits, performance metrics, 
+                            and improvement areas with visual dashboards.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">📤</div>
+                        <h3 class="feature-title">Resource Management</h3>
+                        <p class="feature-description">
+                            Upload and organize study materials, notes, and resources 
+                            for easy access during your study sessions.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🏆</div>
+                        <h3 class="feature-title">Achievement System</h3>
+                        <p class="feature-description">
+                            Earn rewards and unlock achievements for completing study goals 
+                            and maintaining consistent focus during sessions.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3 class="feature-title">Smart Question Bank</h3>
+                        <p class="feature-description">
+                            AI-powered question prediction and practice tests based on 
+                            your study topics and exam patterns.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section class="how-it-works">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">How StudyAI Works</h2>
+                    <p class="section-description">
+                        Three simple steps to transform your exam preparation experience 
+                        with intelligent, adaptive learning technology.
+                    </p>
+                </div>
+
+                <div class="steps-grid">
+                    <div class="step">
+                        <div class="step-icon">📚</div>
+                        <h3 class="step-title">1. Set Your Goals</h3>
+                        <p class="step-description">
+                            Tell us about your exams, subjects, and study preferences. 
+                            Our AI creates a personalized study plan just for you.
+                        </p>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-icon">⏰</div>
+                        <h3 class="step-title">2. Study with Focus</h3>
+                        <p class="step-description">
+                            Enter focus mode for distraction-free study sessions. 
+                            Upload resources and track your progress in real-time.
+                        </p>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-icon">📈</div>
+                        <h3 class="step-title">3. Track & Improve</h3>
+                        <p class="step-description">
+                            Monitor your performance with detailed analytics. 
+                            Earn achievements and continuously optimize your study approach.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Study Session Page (Hidden by default) -->
+        <section id="study" class="page study-page" style="display: none;">
+            <div class="container">
+                <div class="page-header">
+                    <h1 class="page-title">Study Session</h1>
+                    <p class="page-description">Ready for a focused study session?</p>
+                </div>
+
+                <div class="study-grid">
+                    <!-- Session Setup -->
+                    <div class="study-sidebar">
+                        <div class="card">
+                            <div class="card-header">
+                                <h3 class="card-title">🎯 Session Setup</h3>
+                            </div>
+                            <div class="card-content">
+                                <div class="form-group">
+                                    <label for="subject-select">Subject</label>
+                                    <select id="subject-select" class="form-control">
+                                        <option value="">Select a subject</option>
+                                        <option value="mathematics">Mathematics</option>
+                                        <option value="physics">Physics</option>
+                                        <option value="chemistry">Chemistry</option>
+                                        <option value="biology">Biology</option>
+                                        <option value="english">English</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="topic-input">Topic</label>
+                                    <input type="text" id="topic-input" class="form-control" placeholder="Enter study topic">
+                                </div>
+
+                                <div class="form-group">
+                                    <button id="focus-mode-btn" class="btn btn-outline">👁️ Focus Mode</button>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="file-upload">Upload Resources</label>
+                                    <input type="file" id="file-upload" class="form-control" multiple accept=".pdf,.doc,.docx,.txt,.png,.jpg,.jpeg">
+                                    <div id="uploaded-files" class="uploaded-files"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Session Timer -->
+                        <div class="card">
+                            <div class="card-header">
+                                <h3 class="card-title">⏱️ Session Timer</h3>
+                            </div>
+                            <div class="card-content">
+                                <div class="timer-display">
+                                    <div id="timer" class="timer">00:00:00</div>
+                                    <p id="timer-status" class="timer-status">Ready to Start</p>
+                                </div>
+
+                                <div class="timer-controls">
+                                    <button id="start-btn" class="btn btn-primary">▶️ Start</button>
+                                    <button id="pause-btn" class="btn btn-outline" style="display: none;">⏸️ Pause</button>
+                                    <button id="stop-btn" class="btn btn-outline" style="display: none;">⏹️ Stop</button>
+                                </div>
+
+                                <div id="focus-indicator" class="focus-indicator" style="display: none;">
+                                    <span class="focus-icon">👁️</span>
+                                    <span>Focus mode active - monitoring distractions</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Main Study Area -->
+                    <div class="study-main">
+                        <div id="study-content" class="card">
+                            <div class="card-content study-placeholder">
+                                <div class="placeholder-icon">📖</div>
+                                <h3>Ready to Start Studying?</h3>
+                                <p>Select a subject and click start to begin your focused study session. Practice questions will appear once you start.</p>
+                            </div>
+                        </div>
+
+                        <!-- Practice Question (Hidden by default) -->
+                        <div id="question-card" class="card" style="display: none;">
+                            <div class="card-header">
+                                <h3 class="card-title">🧠 Practice Question</h3>
+                            </div>
+                            <div class="card-content">
+                                <div id="question-meta" class="question-meta"></div>
+                                <div id="question-text" class="question-text"></div>
+                                <div id="question-options" class="question-options"></div>
+                                <div id="question-explanation" class="question-explanation" style="display: none;"></div>
+                                <div class="question-actions">
+                                    <button id="check-answer-btn" class="btn btn-primary" style="display: none;">Check Answer</button>
+                                    <button id="next-question-btn" class="btn btn-primary" style="display: none;">Next Question</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard Page (Hidden by default) -->
+        <section id="dashboard" class="page dashboard-page" style="display: none;">
+            <div class="container">
+                <div class="page-header">
+                    <h1 class="page-title">Study Dashboard</h1>
+                    <p class="page-description">Here's your study progress overview.</p>
+                </div>
+
+                <!-- Key Metrics -->
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-content">
+                            <div class="metric-info">
+                                <p class="metric-label">Total Study Time</p>
+                                <p class="metric-value">127h 30m</p>
+                            </div>
+                            <div class="metric-icon">⏰</div>
+                        </div>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-content">
+                            <div class="metric-info">
+                                <p class="metric-label">Sessions</p>
+                                <p class="metric-value">45</p>
+                            </div>
+                            <div class="metric-icon">🎯</div>
+                        </div>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-content">
+                            <div class="metric-info">
+                                <p class="metric-label">Questions</p>
+                                <p class="metric-value">1,247</p>
+                            </div>
+                            <div class="metric-icon">📚</div>
+                        </div>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-content">
+                            <div class="metric-info">
+                                <p class="metric-label">Avg Score</p>
+                                <p class="metric-value">87%</p>
+                            </div>
+                            <div class="metric-icon">📈</div>
+                        </div>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-content">
+                            <div class="metric-info">
+                                <p class="metric-label">Streak</p>
+                                <p class="metric-value">12 days</p>
+                            </div>
+                            <div class="metric-icon">⚡</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Charts and Progress -->
+                <div class="dashboard-grid">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">📊 Weekly Study Activity</h3>
+                        </div>
+                        <div class="card-content">
+                            <canvas id="activity-chart" width="400" height="200"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">📚 Subject Progress</h3>
+                        </div>
+                        <div class="card-content">
+                            <div class="progress-list">
+                                <div class="progress-item">
+                                    <div class="progress-info">
+                                        <span>Mathematics</span>
+                                        <span>85%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 85%"></div>
+                                    </div>
+                                </div>
+                                <div class="progress-item">
+                                    <div class="progress-info">
+                                        <span>Physics</span>
+                                        <span>72%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 72%"></div>
+                                    </div>
+                                </div>
+                                <div class="progress-item">
+                                    <div class="progress-info">
+                                        <span>Chemistry</span>
+                                        <span>91%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 91%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">🏆 Recent Achievements</h3>
+                        </div>
+                        <div class="card-content">
+                            <div class="achievements-list">
+                                <div class="achievement-item">
+                                    <div class="achievement-icon">🎯</div>
+                                    <div class="achievement-info">
+                                        <h4>First Study Session</h4>
+                                        <p>50 points</p>
+                                    </div>
+                                    <div class="achievement-status">✅</div>
+                                </div>
+                                <div class="achievement-item">
+                                    <div class="achievement-icon">⚡</div>
+                                    <div class="achievement-info">
+                                        <h4>Week Streak</h4>
+                                        <p>100 points</p>
+                                    </div>
+                                    <div class="achievement-status">✅</div>
+                                </div>
+                                <div class="achievement-item">
+                                    <div class="achievement-icon">📚</div>
+                                    <div class="achievement-info">
+                                        <h4>100 Questions</h4>
+                                        <p>200 points</p>
+                                    </div>
+                                    <div class="achievement-status">✅</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">Ready to Ace Your Exams?</h2>
+                    <p class="cta-description">
+                        Join thousands of students who have transformed their study habits 
+                        and achieved academic success with StudyAI.
+                    </p>
+                    <button class="btn btn-large" id="cta-btn">Get Started Free</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>StudyAI</h3>
+                    <p>Intelligent exam preparation for academic success.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <a href="#features">Features</a>
+                        <a href="#study">Study Sessions</a>
+                        <a href="#dashboard">Dashboard</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Support</h4>
+                        <a href="#help">Help Center</a>
+                        <a href="#contact">Contact</a>
+                        <a href="#faq">FAQ</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <a href="#about">About</a>
+                        <a href="#privacy">Privacy</a>
+                        <a href="#terms">Terms</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 StudyAI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Authentication Modal -->
+    <div id="auth-modal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Sign In to StudyAI</h3>
+                <button class="modal-close" id="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="auth-form">
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" class="form-control" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Sign In</button>
+                </form>
+                <p class="auth-switch">
+                    Don't have an account? <a href="#" id="signup-link">Sign up</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
